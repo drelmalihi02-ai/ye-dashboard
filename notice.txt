@@ -1,25 +1,35 @@
-🇾🇪 <b>Yemen update | 28 Nov, 21:13 (Sana'a)</b>
-<i>Reports up to 28 Nov, 17:00</i>
+🇾🇪 <b>Yemen update | 29 Nov, 08:08 (Sana'a)</b>
+<i>Reports up to 29 Nov, 05:34</i>
+
+<b>📍 Taiz</b>
+✈️ KSA air strikes hit Hayfan (3 strikes) and Najd Qasim, Al-Misrakh, where a civilian is injured.
+⚠️ IRG/PLC says AA/Houthi shelling injures 4 civilians, incl. a child, in Al-Misrakh and Mashra'a wa Hadnan.
+🔎 New report: Sana'a investigators say a US GBU-12 bomb was used in the Al-Turbah strike that killed 11.
 
 <b>📍 Sana'a</b>
-💥 KSA attack on a gas station in Bayt al-Sha'bi village, Bani Matar, injures 2 civilians.
+🔻 Bir Abu Shamlah, At-Tahrir: toll rises to 1 killed and 14 injured, incl. 2 women.
+💥 Overnight KSA attacks on the capital damage a home in Al-Rawdah, Bani al-Harith.
 
 <b>📍 Sa'dah</b>
-✈️ KSA air strikes on the telecom network in Uzlat Dhuwayb, Haydan, and on Sabr, Sahar.
-🔻 KSA army fire injures a civilian in Shada.
+✈️ 3 KSA air strikes east of Sa'dah city. KSA says it destroyed a ballistic missile launcher in Sa'dah.
+💥 KSA artillery shells Ayyash, Munabbih, and Shada.
 
-<b>📍 Lahj</b>
-🎥 AA/Houthis release footage of an operation that they report drove Saudi-backed forces from the last positions in Al-Madaribah wa Al-Arah to Kharaz camp and the Gulf of Aden coast, with dozens captured.
+<b>📍 Hajjah</b>
+✈️ KSA air strikes destroy a home in Abs city, 6 strikes on Abs in all.
 
-<b>📍 Al-Bayda / Abyan</b>
-⚔️ Reports of heavy AA/Houthi attacks south of Al-Bayda toward the coastal town of Shuqra.
+<b>📍 Al-Bayda</b>
+✈️ KSA air strikes hit a water well in Mukayras and a community college in Al-Dahhaki, Al-Bayda district.
 
-<b>🌊 Gulf of Aden</b>
-⚠️ Reports that armed men seized a cargo ship and its crew 64 nautical miles south-west of Balhaf, Shabwa.
+<b>📍 Ibb</b>
+🔻 Al-Suhul fuel station strike, Al-Makhadir: toll now 3 civilians injured.
 
 <b>🇸🇦 Saudi Arabia</b>
-🛡️ KSA says it intercepted 3 ballistic missiles in two statements, one toward the south. Sirens in Jizan, Khamis Mushait and Abha.
+🚀 AA/Houthis announce 5 operations in 48h on Riyadh airport, Abha and Khamis Mushait radars, Jizan refinery, Hawiyah gas plant and Shuqaiq and Jizan power stations.
+🛡️ AA/Houthis down a ScanEagle drone off Jizan. KSA says it intercepted 4 ballistic missiles toward Al-Shuqaiq, the Eastern Province and Riyadh.
 
-📊 Since 1 Sep: 1056 incidents, 548 civilians killed, 834 injured
+<b>🏛️ Nationwide</b>
+📊 AA/Houthis count 86 KSA strikes and missiles in 24h, 6,124 in total. Health ministry: 1 killed, 31 injured in 24h.
+
+📊 Since 1 Sep: 1067 incidents, 549 civilians killed, 839 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
