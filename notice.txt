@@ -1,35 +1,29 @@
-🇾🇪 <b>Yemen update | 2 Dec, 08:09 (Sana'a)</b>
-<i>Reports up to 1 Dec, 23:40</i>
+🇾🇪 <b>Yemen update | 3 Dec, 08:08 (Sana'a)</b>
+<i>Reports up to 2 Dec, 19:27</i>
 
 <b>📍 Taiz</b>
-🔻 KSA air strikes on homes kill a child in Ash-Shamayatayn and a child in Al-Dabab, Sabir al-Mawadim.
-🔻 2 KSA air strikes on a house in Warzan, Khadir, injure 5, mostly women and children.
-⚠️ IRG/PLC fire injures 4 in Al-Misrakh and 1 in Sabir al-Mawadim.
-✈️ KSA air strikes hit telecom networks in Al-Wazi'iyah, Hayfan and Al-Ta'iziyah. 3 more hit Al-Misrakh.
+🔻 KSA air strike on a pasture in Al-Markaz, Ash-Shamayatayn, kills a shepherd, injures another and kills 30 camels.
+🔻 KSA air strike on an onion storage hangar in Al-Turbah city, Ash-Shamayatayn, seriously injures 3 children and a woman.
+⚠️ IRG/PLC fire damages homes on Al-Khamsin Street, Al-Ta'iziyah. A KSA air strike hit Al-Turbah city before dawn.
 
 <b>📍 Sa'dah</b>
-⚠️ KSA fire injures 2 civilians in Shada. KSA artillery hits its border villages.
-🚀 KSA missiles hit Sahar and Uzlat Ghafirah, Al-Dhaher. 6 KSA air strikes on Kitaf wa al-Boqe' and Sahar.
+✈️ KSA air strikes hit the telecom network on Jabal Al-Miftah, Haydan, twice in one day.
+✈️ 7 KSA air strikes on Wadi Al Abu Jabbarah and Al-Rusayfat, Kitaf wa al-Boqe'. 1 hits the centre of Al-Dhaher.
+🛡️ AA/Houthis shoot down an Israeli Orbiter recon drone over Sa'dah. KSA jets then strike the wreckage.
+🏛️ Sa'dah officials put border casualties from Apr 2022 to Sep 2026 at 694 killed, 4,836 injured, Yemenis and African migrants.
 
 <b>📍 Sana'a</b>
-✈️ KSA air strikes hit Asnaf village, Jahanah, 2 of them near the health centre. A KSA attack hit the capital in the morning.
+💥 KSA drones hit Al-Sunaynah, Sana'a city, overnight. A KSA attack hits near Sana'a airport before dawn.
 
 <b>📍 Hodeidah</b>
-✈️ KSA air strike hits the telecom tower in Al-Khawkhah.
+💥 KSA strikes hit the oil company station in Kilo 4, Hodeidah city.
 
-<b>📍 Hajjah</b>
-✈️ 2 KSA air strikes on Haradh.
-
-<b>📍 Lahj</b>
-✈️ KSA air strike on Wadi Ma'baq, Al-Maqatirah.
+<b>📍 Marib</b>
+🔻 KSA air strike on a farm in Hamdar, Harib al-Qaramish, injures a civilian.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthi missiles hit a KSA-led force camp at Al-Thuwaylah, Asir border. Heavy troop losses reported (combatants).
-🛡️ KSA says it downed 2 cruise missiles toward Riyadh and 6 drones over the Eastern Province. Fire reported at a Jubail petrochemical plant, Dammam airport halts flights.
+🛡️ KSA says it intercepted a ballistic missile toward Jizan. Sirens sound in Jizan and Khamis Mushait.
 
-<b>🏛️ Nationwide</b>
-📊 AA/Houthis count 66 KSA strikes and missiles in 24h, 6,380 in total.
-
-📊 Since 1 Sep: 1138 incidents, 564 civilians killed, 863 injured
+📊 Since 1 Sep: 1150 incidents, 565 civilians killed, 869 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
