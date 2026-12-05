@@ -1,33 +1,32 @@
-🇾🇪 <b>Yemen update | 4 Dec, 08:09 (Sana'a)</b>
-<i>Reports up to 3 Dec, 21:38</i>
-
-<b>📍 Sa'dah</b>
-🔻 KSA attack on children playing outside a home in Al-Sahn, Sa'dah city, kills 9 girls aged 4 to 13 and injures 3.
-🔻 KSA fire kills a civilian in Shada and injures one there and one in Qahr Bani al-Harith, Baqim.
-✈️ KSA air strikes and missiles hit Uzlat Nushur in Al-Safra, Al-Talh in Sahar, east Sa'dah city and Al-Dhaher.
+🇾🇪 <b>Yemen update | 5 Dec, 08:08 (Sana'a)</b>
+<i>Reports up to 5 Dec, 03:49</i>
 
 <b>📍 Taiz</b>
-🔻 KSA air strike on Uzlat Al-Aqhuz, Maqbanah, kills a woman and injures 3 women and girls.
-💥 KSA air strikes set the Kemiko chemicals factory in Al-Ta'iziyah on fire, its second hit in a month.
-✈️ 10 KSA air strikes on Al-Mukha city, 4 on Hayfan, 4 on Al-Misrakh.
+🔻 2 KSA air strikes on a lathe workshop in Al-Hawban, Al-Ta'iziyah, kill a child and injure his mother and 4 others.
+🔻 KSA air strike on a home in Dhi al-Barh, Sabir al-Mawadim, kills a woman and injures a girl. A civilian is killed in Wadi al-Dabab, Jabal Habashi.
+✈️ KSA air strike hits a school in Al-Ashruh, Al-Mawasit, injuring 3. 2 strikes hit Ash-Shamayatayn.
+🔻 IRG/PLC says an AA/Houthi mortar shell killed a 60-year-old woman on 30th Street, west Taiz city.
 
-<b>📍 Hodeidah</b>
-🔻 3 KSA air strikes destroy 3 homes in Al-Khashm, Az-Zuhrah, killing 3 incl. a girl and injuring 10.
+<b>📍 Sa'dah</b>
+🔻 Al-Sahn toll now 10 girls killed and 2 injured after a girl dies of her wounds, Sa'dah city.
+🔻 KSA fire injures 3 civilians in Shada and 1 facing Al al-Shaykh, Munabbih. 4 KSA air strikes hit east of Al-Talh, Sahar.
+
+<b>📍 Al-Bayda</b>
+✈️ KSA air strikes hit Burkan in Mukayras and the telecom network in Al-Quwaym, At-Taffah.
 
 <b>📍 Sana'a</b>
-🔻 KSA air strikes on Al-Furusiyah, Hiziz, Sanhan, kill 2 brothers and injure 4 relatives, then hit rescuers.
+💥 KSA attack on Al-Buhuth neighbourhood, Azal, in the capital injures civilians and damages homes. Drones reported over the city.
 
-<b>📍 Lahj</b>
-🔻 IRG/PLC says an AA/Houthi drone hit a displaced family's tent in Khabt al-Raja', Tur al-Bahah, killing 4 children.
+<b>📍 Hajjah</b>
+🔻 KSA attack on Mustaba injures a civilian.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthis strike King Khalid airport and a target in Riyadh, pumping station 10, the Shuqaiq power plant and camps in Jizan and Asir.
-🛡️ KSA says debris from an intercepted cruise missile hit a Riyadh office tower, injuring 4.
-⚠️ Syria says naval officers died in an accident at a Saudi base. US officials say a Yemeni strike killed them.
+🛡️ KSA says it intercepted a cruise missile over Riyadh on 4 Dec and a ballistic missile toward Riyadh early on 5 Dec.
 
 <b>🏛️ Nationwide</b>
-📊 KSA strikes and missiles: 124 on 2 Dec and 94 on 3 Dec per AA/Houthis, 6,598 since the escalation began.
+📊 KSA strikes and missiles: 52 on 4 Dec per AA/Houthis, 6,650 since the escalation began.
+🔻 AA/Houthi health ministry counts 16 civilians killed, incl. 11 children, and 58 injured in 48 hours.
 
-📊 Since 1 Sep: 1178 incidents, 581 civilians killed, 892 injured
+📊 Since 1 Sep: 1193 incidents, 585 civilians killed, 907 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
