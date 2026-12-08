@@ -1,37 +1,30 @@
-🇾🇪 <b>Yemen update | 7 Dec, 08:04 (Sana'a)</b>
-<i>Reports up to 7 Dec, 02:40</i>
-
-<b>📍 Taiz</b>
-🔻 KSA air strike on Akkad village, Jabal Habashi, kills a woman and her livestock.
-🔻 KSA strike on the Jabal Habashi district security office kills 1 civilian and injures 2.
-✈️ KSA air strikes, 2 each, hit Ghurab, Khadir, and Al-Dabab, Sabir al-Mawadim.
-⚠️ IRG/PLC says AA/Houthi drone attacks on Taiz city neighbourhoods kill 1 civilian and injure 25.
+🇾🇪 <b>Yemen update | 8 Dec, 08:07 (Sana'a)</b>
+<i>Reports up to 8 Dec, 00:22</i>
 
 <b>📍 Sana'a</b>
-🔻 KSA strike on Azal al-Gharbi, Al-Sab'in, injures a man, a woman and her daughter.
-✈️ KSA air strikes: 3 on Al-Hurrah, Bani al-Harith, and 4 on Bani Hushaysh.
-🛡️ AA/Houthi air defences down 11 KSA drones over the capital, Al-Jawf and Hajjah in 48 hours.
+🔻 KSA strike on Hadda Mail market, Al-Sab'in, kills 2 restaurant workers, injures 1 and burns shops and cars.
+✈️ KSA air strikes hit Bani al-Harith, Bani Hushaysh, Bani Matar and Jabal Attan. Drones hit Dhahr Humayr and Al-Hatarish.
 
-<b>📍 Al-Dhale</b>
-🔻 KSA air strike on a home in Al-Arfaf, Damt, kills a man, a woman and a child of one family and injures 6.
-🔻 IRG/PLC shelling injures 2 girls in Qa'tabah.
+<b>📍 Taiz</b>
+🔻 KSA strike on a water desalination station in Al-Ta'iziyah kills 3 and injures 6.
+✈️ KSA air strikes: 4 on Al-Dabab, others on Jabal Han, a fuel station in Al-Hawban and Sinmat, Sabir.
 
-<b>📍 Lahj</b>
-🔻 KSA strike on a fishing boat off Bir Issa kills a fisherman, another missing. A KSA strike destroys a mosque in Al-Madaribah.
+<b>📍 Sa'dah</b>
+🔻 Al-Sahn toll rises to 11 girls as Nada al-Awawi dies of her wounds.
+✈️ 3 KSA air strikes on the telecom network in Al Ammar, Al-Safra. KSA fire injures a citizen in Qahr Bani al-Harith, Baqim.
 
-<b>📍 Hodeidah</b>
-🔻 Al-Khubah, Al-Luhayyah, toll now 3 killed incl. a child.
+<b>📍 Ibb</b>
+🔻 2 KSA air strikes on telecom towers in Husn Ansab, Ar-Radmah, kill 1 and injure 4.
 
-<b>📍 Al-Jawf</b>
-🚀 AA/Houthis fire 2 ballistic missiles at IRG/PLC gatherings in the Al-Jawf desert, first reports.
+<b>📍 Al-Bayda</b>
+✈️ KSA air strikes hit Nati', Nu'man and Az-Zahir districts.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthi drone hits Al-Faisaliyah tower in Riyadh, damaging its facade. KSA says a projectile hit an office tower, no injuries.
-🛡️ KSA says it downed 2 more drones toward Riyadh and 3 toward the south, and AA/Houthis attacked the Farasan Island power station.
+💥 Blast heard in Riyadh after sirens. KSA says it downed a ballistic missile toward Riyadh and a drone toward the western region.
 
 <b>🏛️ Nationwide</b>
-📊 KSA strikes and missiles: 128 on 6 Dec per AA/Houthis, 6,861 since the escalation began. Health ministry in Sana'a: 15 killed, 55 injured in 48 hours.
+📊 KSA strikes and missiles: 93 on 7 Dec per AA/Houthis, 6,954 since the escalation began. IRG/PLC says it carried out 507 strikes on AA/Houthi positions.
 
-📊 Since 1 Sep: 1231 incidents, 602 civilians killed, 960 injured
+📊 Since 1 Sep: 1239 incidents, 609 civilians killed, 971 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
