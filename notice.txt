@@ -1,30 +1,29 @@
-🇾🇪 <b>Yemen update | 8 Dec, 08:07 (Sana'a)</b>
-<i>Reports up to 8 Dec, 00:22</i>
+🇾🇪 <b>Yemen update | 9 Dec, 08:08 (Sana'a)</b>
+<i>Reports up to 9 Dec, 05:47</i>
 
 <b>📍 Sana'a</b>
-🔻 KSA strike on Hadda Mail market, Al-Sab'in, kills 2 restaurant workers, injures 1 and burns shops and cars.
-✈️ KSA air strikes hit Bani al-Harith, Bani Hushaysh, Bani Matar and Jabal Attan. Drones hit Dhahr Humayr and Al-Hatarish.
+🔻 KSA strikes on 4 power substations: 2 killed at Jadr, Bani al-Harith, 25 injured incl. children at Al-Hafa, Al-Sab'in.
+🔻 KSA drone strike on a poultry slaughterhouse in Bani al-Harith kills 2 workers and injures 15.
+🏥 KSA drones hit a paint warehouse beside Al-Khamsin hospital, Al-Sab'in. The hospital evacuates, 30 cars burn.
 
 <b>📍 Taiz</b>
-🔻 KSA strike on a water desalination station in Al-Ta'iziyah kills 3 and injures 6.
-✈️ KSA air strikes: 4 on Al-Dabab, others on Jabal Han, a fuel station in Al-Hawban and Sinmat, Sabir.
+✈️ Over 40 KSA air strikes hit Al-Mukha port and airport. 8 hit Dhabah, Mawiyah, destroying 3 homes.
+🔻 KSA air strike on a car repair workshop in Al-Dabab, Sabir al-Mawadim, kills 2 and injures 4.
+⛽ KSA strikes hit gas and fuel stations in Al-Dhakrah, Al-Janad and Al-Barh, Maqbanah (1 injured).
+
+<b>📍 Hodeidah</b>
+🔻 KSA strike on the Ras Isa port gas station, As-Salif, injures 31 workers and drivers.
 
 <b>📍 Sa'dah</b>
-🔻 Al-Sahn toll rises to 11 girls as Nada al-Awawi dies of her wounds.
-✈️ 3 KSA air strikes on the telecom network in Al Ammar, Al-Safra. KSA fire injures a citizen in Qahr Bani al-Harith, Baqim.
-
-<b>📍 Ibb</b>
-🔻 2 KSA air strikes on telecom towers in Husn Ansab, Ar-Radmah, kill 1 and injure 4.
-
-<b>📍 Al-Bayda</b>
-✈️ KSA air strikes hit Nati', Nu'man and Az-Zahir districts.
+⚠️ KSA fire injures 2 in Hattab, Baqim, and 1 in Shada. An air strike east of Sa'dah city injures 1.
 
 <b>🇸🇦 Saudi Arabia</b>
-💥 Blast heard in Riyadh after sirens. KSA says it downed a ballistic missile toward Riyadh and a drone toward the western region.
+🚀 AA/Houthis order the Kingdom Tower in Riyadh evacuated. Hours later an AA/Houthi missile hits it. KSA says it downed 2 ballistic and 2 cruise missiles toward Riyadh, and a tower was damaged.
+💥 AA/Houthi drone sets the Khamis Mushait gas station on fire, 4 workers injured. KSA reports a missile attack on Jizan, no injuries.
 
 <b>🏛️ Nationwide</b>
-📊 KSA strikes and missiles: 93 on 7 Dec per AA/Houthis, 6,954 since the escalation began. IRG/PLC says it carried out 507 strikes on AA/Houthi positions.
+📊 133 KSA strikes and missiles on 8 Dec per AA/Houthis, 7,087 in total. IRG/PLC says it carried out 1,124 strikes on AA/Houthi positions.
 
-📊 Since 1 Sep: 1239 incidents, 609 civilians killed, 971 injured
+📊 Since 1 Sep: 1270 incidents, 615 civilians killed, 1053 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
