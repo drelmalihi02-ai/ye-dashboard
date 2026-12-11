@@ -1,32 +1,35 @@
-🇾🇪 <b>Yemen update | 10 Dec, 08:07 (Sana'a)</b>
-<i>Reports up to 9 Dec, 21:13</i>
+🇾🇪 <b>Yemen update | 11 Dec, 08:07 (Sana'a)</b>
+<i>Reports up to 11 Dec, 04:11</i>
 
 <b>📍 Taiz</b>
-🔻 KSA air strike on Bani Khawlan, Jabal Habashi, kills 3 and injures several.
-🏥 3 KSA air strikes destroy a health centre in Al-Ahyuq, Al-Wazi'iyah, and kill a woman.
-✈️ KSA air strikes injure a child in Al-Dabab, hit a home in Al-Dhira' (Sabir al-Mawadim), shops in Al-Aqrud (Al-Misrakh) and homes in Ma'shar (Hayfan).
-⚠️ IRG/PLC says AA/Houthi mortar fire killed a man in Sabir al-Mawadim and injured a boy in Al-Aqrud, Al-Misrakh.
-
-<b>📍 Sa'dah</b>
-📡 2 KSA air strikes hit the telecom network on Jabal Al-Miftah, Haydan.
-🚀 KSA missile and artillery fire hits Ghafirah, Al-Dhaher.
+⚔️ AA/Houthi forces launch a large ground offensive on Taiz city, reported to take the 35th Armoured Brigade camp, the Old Airport area and 30th Street. IRG/PLC says it repelled the attacks.
+🔻 3 KSA air strikes destroy a home in Al-Jirat, Abdan (Al-Misrakh). 3 more injure a man in Al-Athawir, Hayfan.
+💧 KSA strikes destroy 2 water wells in Al-Armah (Sabir al-Mawadim) and a water pump in Al-Rahwah (Al-Ta'iziyah).
+⚠️ IRG/PLC shelling injures a child in Bilad al-Wafi, Jabal Habashi.
 
 <b>📍 Sana'a</b>
-🔻 Toll now 12 killed, 51 injured in the KSA strike on the Al-Hafa substation and nearby homes, Al-Sab'in. Most are women and children.
+🎓 KSA air strike destroys the Sana'a University veterinary lab in Ma'in and injures 8 students.
+⛽ KSA attack on 3 fuel stations in Al-Sabahah, Bani Matar, kills 1 and injures 9, incl. 3 children.
+✈️ KSA air strike on Nihm customs injures 2. KSA attack damages homes in Shu'ub.
 
-<b>📍 Marib</b>
-⚠️ A KSA war remnant kills a girl herding sheep in Sirwah.
+<b>📍 Hajjah</b>
+🔻 2 KSA air strikes on a gold mine in Mustaba kill a man and injure 2, incl. a child.
 
-<b>📍 Hadramawt</b>
-🔄 IRG/PLC Emergency Forces leave Seiyun and Al-Abr. IRG/PLC Nation Shield forces take their positions.
+<b>📍 Hodeidah</b>
+✈️ KSA air strike injures a man and a child in Al-Dahmiyah, Hodeidah city.
+
+<b>📍 Dhamar</b>
+✈️ KSA air strikes hit the oil company building and the customs hall in Dhamar city.
+
+<b>📍 Sa'dah</b>
+✈️ KSA air strikes hit Marran and the Jabal Ibn Uraij telecom site, Saqin. KSA artillery hits Shada.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthi strikes hit Jeddah port, power stations in Jizan and Farasan and the Khamis Mushait gas station. Satellite images show a crater on the Farasan plant.
-💥 KSA says 13 people were injured at the Kingdom Tower in Riyadh. KSA says it downed a cruise missile and 2 drones.
+🚀 AA/Houthi strike on the KSA 11th Brigade camp in Samtah, Jizan.
 
 <b>🏛️ Nationwide</b>
-📊 68 KSA strikes and missiles on 9 Dec per AA/Houthis, 7,155 in total. Sana'a health ministry: 16 killed, 95 injured in 24 hours. IRG/PLC says it carried out 675 strikes.
+📊 80 KSA strikes and missiles on 10 Dec per AA/Houthis, 7,235 in total. IRG/PLC says it carried out 900 strikes.
 
-📊 Since 1 Sep: 1278 incidents, 632 civilians killed, 1080 injured
+📊 Since 1 Sep: 1301 incidents, 634 civilians killed, 1105 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
