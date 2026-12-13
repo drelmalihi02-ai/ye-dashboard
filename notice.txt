@@ -1,35 +1,34 @@
-🇾🇪 <b>Yemen update | 12 Dec, 08:07 (Sana'a)</b>
-<i>Reports up to 11 Dec, 20:51</i>
+🇾🇪 <b>Yemen update | 13 Dec, 08:08 (Sana'a)</b>
+<i>Reports up to 13 Dec, 03:29</i>
 
 <b>📍 Taiz</b>
-⚠️ IRG/PLC shelling injures 3 children and a woman in Al-Jumlah, Salah district.
-✈️ 2 KSA air strikes hit Naqil Najd Qasim, Al-Misrakh.
-🔻 IRG/PLC says AA/Houthi shelling and drones kill 4 civilians and injure 11 in Taiz city, Mashra'a wa Hadnan and Sabir al-Mawadim. AA/Houthis keep the Al-Hanajir crossing into the city closed.
-
-<b>📍 Sa'dah</b>
-🔻 KSA air strikes on the security prison in Sa'dah city kill 28 detainees and injure 23. It held 80 to 90 inmates.
-💥 KSA artillery hits northern Razih. KSA fire injures a citizen in Shada.
-
-<b>📍 Hodeidah</b>
-🔻 KSA air strikes on the As-Sukhnah security administration kill 5 and injure 10.
-✈️ 5 KSA air strikes hit Hodeidah port. A KSA strike in Hodeidah city injures 2.
+🔻 KSA air strikes on 4 homes in Al-Sarari, Sabir al-Mawadim, kill 5 incl. 2 children and injure 4.
+✈️ KSA strikes hit water wells in Al-Haymah, Al-Ta'iziyah, and injure a man in Al-Dabab.
+⚠️ IRG/PLC says AA/Houthi shelling kills a girl and injures 21 civilians across Taiz. AA/Houthi forces take Al-Hinna village south of the Jabal Sabir summit.
 
 <b>📍 Sana'a</b>
-⛽ KSA strike on people at the Al-Sabahah oil company station, Bani Matar, kills 8 and injures 12.
+🔻 KSA strikes on homes in Artal injure 11 incl. 7 women and a baby. A strike on Al-Maghrabah market, Manakhah, kills 1 and injures 4.
+✈️ New KSA strike on the Jadr slaughterhouse, Bani al-Harith, kills 1. Hiziz toll rises to 3 as a mother dies.
 
-<b>📍 Dhamar</b>
-✈️ KSA strike hits the customs authority in Dhamar city again.
+<b>📍 Sa'dah</b>
+🔻 Toll now 57 killed and 27 injured in the KSA strike on the Sa'dah city prison.
+💥 KSA strike on Marran. KSA artillery hits Razih, Shada and Ghamr, a citizen injured in Shada.
 
-<b>📍 Amran</b>
-✈️ KSA air strike kills over 50 grazing sheep in Al-Adi, Harf Sufyan.
+<b>📍 Al-Bayda</b>
+🔻 KSA strike on the government compound and Al-Wahdah school in As-Sawma'ah kills 4 and injures 12 incl. 4 children.
+
+<b>📍 Hodeidah</b>
+⛽ KSA strikes hit the Salbah gas station in Al-Khushm, Az-Zuhrah, and the oil company in Al-Qanawis.
+
+<b>📍 Aden</b>
+💥 IRG/PLC says 3 AA/Houthi drones hit the coast guard HQ in Tawahi, killing 5 personnel and injuring 8.
 
 <b>🇸🇦 Saudi Arabia</b>
-⚠️ AA/Houthis name Jeddah port a target and tell people to leave the King Abdullah Financial District towers in Riyadh.
-🛡️ KSA says it intercepted 3 drones and 2 ballistic missiles fired at Riyadh, the south and the west.
+🚀 AA/Houthis strike Pump Station 9 on the East-West pipeline, Jeddah port, Gasco and the financial district in Riyadh, and Ramin island.
 
 <b>🏛️ Nationwide</b>
-📊 108 KSA air strikes on 11 Dec per AA/Houthis, 7,343 in total. IRG/PLC says it carried out 872 strikes.
+📊 143 KSA air strikes on 12 Dec per AA/Houthis, 7,486 in total. IRG/PLC says it carried out 854 strikes.
 
-📊 Since 1 Sep: 1312 incidents, 675 civilians killed, 1157 injured
+📊 Since 1 Sep: 1335 incidents, 717 civilians killed, 1194 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
