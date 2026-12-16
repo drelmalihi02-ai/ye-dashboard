@@ -1,41 +1,33 @@
-🇾🇪 <b>Yemen update | 15 Dec, 08:08 (Sana'a)</b>
-<i>Reports up to 15 Dec, 01:25</i>
+🇾🇪 <b>Yemen update | 16 Dec, 08:06 (Sana'a)</b>
+<i>Reports up to 15 Dec, 19:32</i>
 
 <b>📍 Taiz</b>
-🔻 KSA air strike on a home in Al-Qahfah, Al-Ma'afer, injures a mother and her 5 children.
-✈️ KSA strikes hit Al-Tahrir school, Al-A'dan telecom and homes in Sabir al-Mawadim, injuring a woman.
-⚠️ IRG/PLC says AA/Houthi shelling kills 2 women and injures 5 in the Old Airport area and Al-Aqrud.
-🔺 AA/Houthi forces take Nahman, Hayran and Al-Awat villages around Jabal Sabir. Dozens of families displaced.
-
-<b>📍 Hodeidah</b>
-🔻 KSA attack on Bajil rural hospital's obstetric emergency building kills 7 staff and injures 9.
-⛽ KSA attack on 2 fuel stations in Al-Marawi'ah injures 3. Ras Isa port hit twice, Hodeidah airport struck.
+🔻 KSA attack on the home of Yusuf al-Junayd in Sabir al-Mawadim kills 3 children and a man and injures 8.
+🔺 AA/Houthi forces push on Al-Arous summit, Jabal Sabir, and take Al-Mahras village. IRG/PLC forces pull back from Al-Arous fort.
+✈️ KSA air strikes hit Al-Arish and Al-Awat, Jabal Sabir. One strike hits IRG/PLC reinforcements near Al-Arous.
+⚠️ IRG/PLC says AA/Houthi mortar fire kills a civilian and injures 2 in Al-Najadah and the Old Airport area.
 
 <b>📍 Sa'dah</b>
-🔻 Sa'dah prison toll now 65, forensic team says. KSA artillery kills 2 and injures 3 in Al-Jabbanah, Shada.
+⛽ KSA air strike on a fuel station in Sa'dah city kills 6 and injures 38 incl. women and children, initial toll.
+🔻 New report on the prison strike: 77 detainees were held there, 36 inmates and 8 staff buried so far. Toll stays at 65.
 
-<b>📍 Marib</b>
-📡 2 KSA air strikes on a telecom network in Majzar. IRG/PLC says 6 AA/Houthi ballistic missiles hit Marib city.
+<b>📍 Ibb</b>
+✈️ KSA air strikes on the outskirts of Ibb city. A strike hits a parked bus at Dhi al-Shat, Al-Mashannah, injuring a motorcyclist.
 
-<b>📍 Sana'a</b>
-🏭 KSA air strike destroys a plastics factory in Shibam Dhamarmar, Bani Hushaysh, injuring 5 incl. 2 children.
-
-<b>📍 Al-Bayda</b>
-📡 3 KSA air strikes on telecom networks in Al-Malajim and At-Taffah.
-
-<b>📍 Raymah</b>
-⛽ 5 KSA air strikes on the oil company headquarters in As-Salafiyah.
-
-<b>📍 Al-Jawf</b>
-🛡️ AA/Houthis down a KSA Bayraktar Akinci drone, the fourth since the escalation.
+<b>📍 Lahj</b>
+⚔️ IRG/PLC and AA/Houthi forces clash in Al-Maqatirah and Tur al-Bahah. IRG/PLC forces close the Al-Turbah road, travellers turned back.
 
 <b>🇸🇦 Saudi Arabia</b>
-💥 Loud blast and smoke over Al-Faisaliah tower, Riyadh. KSA says it intercepted a drone over Riyadh.
-⚠️ AA/Houthis name Jeddah port a target after the Ras Isa strike and tell ships to leave.
+🚀 Sirens and a loud blast in Riyadh before dawn. KSA says it intercepted a ballistic missile, then 3 drones toward Riyadh.
+⚠️ Sirens in the Eastern Province and Jizan. Flights halted at Dammam airport.
+📢 AA/Houthis announce new operations deep inside KSA on the evening of 15 Dec, details not yet released.
+
+<b>🌊 Red Sea</b>
+🏴‍☠️ 4 armed men from a skiff board a bulk carrier 98 nm south of Nishtun, Al-Mahrah, the fifth such incident in a month.
 
 <b>🏛️ Nationwide</b>
-📊 AA/Houthis count 133 and 174 KSA strikes on 13 and 14 Dec, 7,793 since the escalation.
+📊 IRG/PLC says it carried out 1,358 strikes on AA/Houthis in a day, incl. 73 air strikes.
 
-📊 Since 1 Sep: 1361 incidents, 743 civilians killed, 1223 injured
+📊 Since 1 Sep: 1362 incidents, 747 civilians killed, 1231 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
