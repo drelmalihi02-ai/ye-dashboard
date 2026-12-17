@@ -1,39 +1,32 @@
-🇾🇪 <b>Yemen update | 16 Dec, 22:41 (Sana'a)</b>
-
-<b>📍 Taiz</b>
-🏥 KSA strikes on the Kuwait health centre in Al-Mukha city kill a man and a girl, injure 8.
-✈️ KSA strikes hit Yanan, Al-Tabasha'ah and a school in Sabir al-Mawadim, Al-Jirat in Al-Misrakh and fuel stations in Dhubab and Al-Ta'iziyah.
-🔻 KSA strikes injure 2 children in Al-Aqrud, Al-Misrakh. IRG/PLC shelling injures a man in Al-A'bus, Hayfan.
-🏫 3 KSA strikes destroy Al-Fath school, Al-Ta'iziyah, 3 hit a home in Al-Badw, Khadir.
-🔺 AA/Houthi forces take Jabal al-Arous, Jabal Sabir, after IRG/PLC forces withdraw. Families flee Sabir al-Mawadim.
-⚠️ IRG/PLC says an AA/Houthi drone injured 6 children in Bir Basha, Taiz city.
-
-<b>📍 Ibb</b>
-🔻 KSA strike on Bedouin and displaced tents in Bayt al-Haydari, Ar-Radmah, kills 15 incl. 9 children and 5 women.
-⛽ KSA strike on a fuel complex in As-Sayyani injures 3. Al-Mashannah toll now 1 killed, 1 injured.
-
-<b>📍 Sa'dah</b>
-🔻 KSA fire injures 10 in Munabbih, Baqim and Al-Dhaher, incl. 4 African migrants, and kills a citizen in Shada.
+🇾🇪 <b>Yemen update | 17 Dec, 08:06 (Sana'a)</b>
+<i>Reports up to 17 Dec, 03:19</i>
 
 <b>📍 Sana'a</b>
-✈️ KSA attack on the capital late on 15 Dec. 3 KSA strikes on Sana'a city on 16 Dec evening.
+🕌 KSA attack heavily damages Hayel mosque in Al-Dairi, Sana'a city, the 81st mosque hit in this escalation.
+💥 KSA attack hits a poultry farm in Bir Zahir, Bani al-Harith.
+
+<b>📍 Taiz</b>
+✈️ KSA strikes hit Al-Mukha city, a gas station at Mafraq al-Mukha, Mawza, and the Dhi al-Barh road, Al-Misrakh.
+
+<b>📍 Hajjah</b>
+🔻 KSA air strike on a farm in Al-Mazraq, Haradh, badly injures a citizen.
+
+<b>📍 Ibb</b>
+⛽ Al-Musalli fuel complex toll rises to 5 injured, incl. a child, As-Sayyani.
 
 <b>📍 Hodeidah</b>
-✈️ 3 KSA strikes on Kamaran island.
+💥 KSA attack hits Ras Isa port, As-Salif, after midnight.
 
-<b>📍 Al-Jawf</b>
-🏢 KSA attack on the Al-Hazm customs centre.
+<b>📍 Marib</b>
+🚀 AA/Houthi ballistic missiles hit military camps in Marib city.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthi strikes on Al-Faisaliah tower, a power station and the refinery in Riyadh, Jeddah port, Sadara in Jubail and a Jizan camp.
-⚠️ KSA says it downed a cruise missile over Riyadh.
+🚀 AA/Houthi missiles hit the Jizan power station. KSA says power is being restored and vows a response.
+⚠️ Sirens in the Eastern Province. Flights halt at Dammam and other Saudi airports.
 
 <b>🌊 Red Sea</b>
-⚠️ A tanker hit by an unknown projectile sinks off Djibouti, with casualties. No claim yet.
+🚢 New report: the tanker sunk off Djibouti on 16 Dec was Saudi-owned, sailing with its tracker off.
 
-<b>🏛️ Nationwide</b>
-📊 AA/Houthi tally: 134 and 97 KSA strikes on 15 and 16 Dec, 8,024 in total.
-
-📊 Since 1 Sep: 1387 incidents, 766 civilians killed, 1259 injured
+📊 Since 1 Sep: 1394 incidents, 766 civilians killed, 1262 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
