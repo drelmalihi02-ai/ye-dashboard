@@ -1,32 +1,36 @@
-🇾🇪 <b>Yemen update | 17 Dec, 08:06 (Sana'a)</b>
-<i>Reports up to 17 Dec, 03:19</i>
-
-<b>📍 Sana'a</b>
-🕌 KSA attack heavily damages Hayel mosque in Al-Dairi, Sana'a city, the 81st mosque hit in this escalation.
-💥 KSA attack hits a poultry farm in Bir Zahir, Bani al-Harith.
+🇾🇪 <b>Yemen update | 18 Dec, 08:09 (Sana'a)</b>
+<i>Reports up to 18 Dec, 04:25</i>
 
 <b>📍 Taiz</b>
-✈️ KSA strikes hit Al-Mukha city, a gas station at Mafraq al-Mukha, Mawza, and the Dhi al-Barh road, Al-Misrakh.
+✈️ KSA air strike on a home in Al-Matali, Al-Aqrud, Al-Misrakh, kills 2 children and injures 2.
+✈️ KSA strikes hit Al-Jirat and its water project, Al-Misrakh.
+🔻 IRG/PLC shelling killed a woman and injured a girl in Bardad, Sabir al-Mawadim, on 14 Dec. An IRG/PLC mortar injures a woman in Haymah al-Ulya, Al-Misrakh.
+⚔️ AA/Houthi forces take the Al-Shaqab and Kahlan front, Sabir al-Mawadim, incl. Al-Najadah and Nahman.
+🚑 IRG/PLC says AA/Houthi fire hit an ambulance on the Jabal Sabir road and injured 3 civilians in Taiz.
 
-<b>📍 Hajjah</b>
-🔻 KSA air strike on a farm in Al-Mazraq, Haradh, badly injures a citizen.
-
-<b>📍 Ibb</b>
-⛽ Al-Musalli fuel complex toll rises to 5 injured, incl. a child, As-Sayyani.
+<b>📍 Sana'a</b>
+💥 KSA drone hits the Sana'a market in Daris, Bani al-Harith, damaging more than 9 shops and nearby homes.
 
 <b>📍 Hodeidah</b>
-💥 KSA attack hits Ras Isa port, As-Salif, after midnight.
+✈️ KSA air strikes hit oil company sites in Hodeidah port and a vegetable market and grain silos at Kilo 16.
+
+<b>📍 Sa'dah</b>
+📡 4 KSA air strikes hit the telecom network in Rabu' al-Hudud, Majz.
 
 <b>📍 Marib</b>
-🚀 AA/Houthi ballistic missiles hit military camps in Marib city.
+📡 3 KSA air strikes hit the telecom network in Qaniyah, Mahliyah.
+
+<b>📍 Al-Bayda</b>
+📡 3 KSA air strikes hit the telecom network in Al-Wahbiyah.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthi missiles hit the Jizan power station. KSA says power is being restored and vows a response.
-⚠️ Sirens in the Eastern Province. Flights halt at Dammam and other Saudi airports.
+🛡️ KSA says it intercepted 2 ballistic missiles over the Eastern Province and 2 drones heading for Riyadh.
+⚠️ Sirens in Najran. Flights halt again at several Saudi airports. KSA confirms power cuts in Jizan after the power station strike.
 
-<b>🌊 Red Sea</b>
-🚢 New report: the tanker sunk off Djibouti on 16 Dec was Saudi-owned, sailing with its tracker off.
+<b>🏛️ Nationwide</b>
+🩸 Health ministry in Sana'a: KSA strikes and IRG/PLC shelling killed 66 civilians, incl. 35 children, and injured 223 in 6 days.
+📊 KSA carried out 144 air strikes and missiles in 24 hours, 8,168 since the escalation began.
 
-📊 Since 1 Sep: 1394 incidents, 766 civilians killed, 1262 injured
+📊 Since 1 Sep: 1405 incidents, 769 civilians killed, 1266 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
