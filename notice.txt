@@ -1,34 +1,38 @@
-🇾🇪 <b>Yemen update | 19 Dec, 08:07 (Sana'a)</b>
-<i>Reports up to 19 Dec, 05:00</i>
+🇾🇪 <b>Yemen update | 20 Dec, 08:09 (Sana'a)</b>
+<i>Reports up to 20 Dec, 03:10</i>
 
 <b>📍 Taiz</b>
-✈️ KSA air strike on a home in Al-Mukh'af, Al-Aqrud, Al-Misrakh, injures 5 of one family incl. women and children.
-✈️ KSA air strike on Hubail al-Nawb, Salah, injures a woman and a girl and damages homes.
-💣 A war-remnant mine kills 2 civilians in Al-Haraqiyah, Dhubab.
-⚔️ AA/Houthi forces take the rest of Al-Sirmayn and Amiqah village north of Al-Arous, Jabal Sabir.
-🔻 IRG/PLC says AA/Houthi mortar fire killed a civilian and injured another in the Old Airport area, Taiz city.
-🛣️ The Al-Dabab road into Taiz city reopens to traffic.
+✈️ KSA air strike on the 21 September park well, Al-Hawban, Al-Ta'iziyah, kills 2 civilians and injures 1.
+✈️ 2 KSA air strikes on Al-Aqrud, Al-Misrakh, injure 2 children. A strike in Jabal Habashi injures 2.
+✈️ KSA strikes hit the Jabal Munif telecom site, Ash-Shamayatayn, and Al-Mukha port.
+⚔️ AA/Houthi forces secure the whole Al-Aqrud front, Jabal Sabir, and the rest of Jabal Danq, Adhud front.
+🔻 IRG/PLC says AA/Houthi fire killed 2 boys in Dubbah and injured 6 civilians in Taiz city and Jabal Sabir.
 
 <b>📍 Sana'a</b>
-💥 KSA attack on Harat al-Hadn, Jadr, Bani al-Harith, injures several and damages homes.
-🛡️ AA/Houthi air defences fire on drones over Sana'a city, one reported down.
-
-<b>📍 Hodeidah</b>
-✈️ KSA strikes hit the Bajil power station, Ras Isa port (2 strikes) and Hodeidah port.
+💥 KSA air strikes on gas trailers at Al-Mufazzar station and traffic on Al-Hatarish road kill 10, injure 33 incl. 9 children.
+💥 KSA attack on Al-Fawaris, Azal, injures a civilian. Jadr toll now a child and 2 women injured.
 
 <b>📍 Sa'dah</b>
-🔻 KSA fire kills 2 civilians in Shada and injures 2 in Hattab, Baqim.
+✈️ KSA strikes hit telecom sites on Jabal Ibn Uraij, Saqayn, and in Katfa, Munabbih. KSA artillery hits Ghamr and Razih.
+
+<b>📍 Hodeidah</b>
+✈️ KSA strikes Ras Isa port, As-Salif. KSA says it hit 3 ships it says carried smuggled supplies.
+
+<b>📍 Al-Jawf</b>
+✈️ KSA air strike on a telecom site in Barat al-Anan.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthis strike the Riyadh refinery, Riyadh power plant 9, the Jizan power station and refinery and the Hawiyah gas plant.
-⚡ KSA says a power station in Al-Madaya, Jizan, was hit and caught fire, cutting power in parts of the region.
-⚠️ Sirens in Jizan and Najran. Flights halt again at Dammam and Jeddah.
+🚀 AA/Houthis strike Sabya, Al-Madaya and Al-Usaylah power stations and Al-Aqabah and 11th Brigade camps in Jizan.
+🛡️ KSA says it intercepted a cruise missile and a drone fired toward Riyadh. Sirens in Najran.
+
+<b>🌊 Red Sea</b>
+⚠️ AA/Houthis declare Jeddah and all Saudi Red Sea ports targets and tell ships and staff to leave.
 
 <b>🏛️ Nationwide</b>
-🎯 AA/Houthis strike IRG/PLC forces in Taiz and east Al-Jawf.
-📊 KSA carried out 132 air strikes and missiles in 24 hours, 8,300 since the escalation began.
-📊 IRG/PLC says it carried out 1,016 strikes on AA/Houthis in a day, incl. 59 air strikes.
+📊 KSA carried out 130 air strikes in 24 hours, 8,430 since the escalation began.
+🔻 Health ministry: 80 civilians killed or injured in 72 hours.
+📊 IRG/PLC says it carried out 1,323 strikes on AA/Houthis in a day, incl. 30 air strikes.
 
-📊 Since 1 Sep: 1414 incidents, 773 civilians killed, 1275 injured
+📊 Since 1 Sep: 1430 incidents, 785 civilians killed, 1317 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
