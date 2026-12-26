@@ -1,32 +1,38 @@
-🇾🇪 <b>Yemen update | 25 Dec, 08:08 (Sana'a)</b>
-<i>Reports up to 25 Dec, 04:12</i>
+🇾🇪 <b>Yemen update | 26 Dec, 08:07 (Sana'a)</b>
+<i>Reports up to 26 Dec, 04:00</i>
+
+<b>📍 Hodeidah</b>
+✈️ 2 KSA air strikes hit food truck drivers at Ras Isa port, As-Salif, killing 2 and injuring 10.
+💥 KSA attack puts the main Hodeidah solar power station out of service.
+✈️ KSA strikes hit Ras Isa port again overnight, then a series of strikes hits Al-Salif port.
 
 <b>📍 Taiz</b>
-📍 AA/Houthi forces take Jabal Al-Arous, Watir and the hills up to Jabal Mahrum and the Caltex network above Taiz city, Sabir al-Mawadim.
-✈️ KSA air strikes hit a farm in Al-Kassir, Ash-Shamayatayn, destroying beehives.
-⚠️ IRG/PLC says AA/Houthi shelling and sniper fire injure 8 civilians, incl. 4 children, in west Taiz city.
+💥 KSA attack on homes in Wadi Amir, Salah, kills 1 and injures 5.
+✈️ KSA strikes destroy a school in Uzlat Bahir, Mawiyah, and hit Zayed park, Jabal Sabir.
+📍 AA/Houthi forces now control Jabal Sabir, the last high ground above Taiz city.
 
 <b>📍 Amran</b>
-✈️ 12 KSA air strikes hit telecom networks on Jabal Al-Shaqra, Sufyan (5), and Jabal Al-Tulaili, As-Sawd (7).
+💥 KSA attacks on 3 power stations in Amran city and Khamir kill 1 and injure 9, mostly women.
+✈️ KSA strikes hit a poultry farm in Kharif and the telecom network in Raydah (4).
 
-<b>📍 Sa'dah</b>
-💥 KSA fire kills a citizen in Shada border district and later injures 2 more facing the district.
-
-<b>📍 Lahj</b>
-✈️ KSA air strike on Dhamran, Al-Qubaytah, seriously injures 3 children and 2 women.
+<b>📍 Ibb</b>
+✈️ KSA strike hits a power station in Wadi Al-Haf, As-Saddah. A KSA attack hits the Al-Thawra hospital yard, Ibb city.
 
 <b>📍 Sana'a</b>
-💥 KSA attack hits the flood drainage office near Al-Thawra park, Ath-Thawrah, damaging Al-Rahma mosque and homes.
+💥 KSA attack hits the Al-Ashwal lighting factory, Sixty street, Ath-Thawrah, damaging homes.
+🔻 Ahfad Bilal camp toll now 56 killed and injured, mostly children. Investigators say 2 GBU bombs hit.
+
+<b>📍 Sa'dah</b>
+💥 KSA artillery shells Ghur al-Mashwat (Ghamr), Ghafirah (Al-Dhaher) and Razih.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthis strike the Shedgum gas plant, Eastern Province. Satellite images show a large fire.
-🛡️ KSA says it intercepted a ballistic missile toward the east. New satellite images show a building destroyed at the Jizan power station.
+🛡️ KSA says it intercepted a drone toward Riyadh.
 
 <b>🏛️ Nationwide</b>
-📊 KSA carried out 146 air strikes in 24 hours, 9,162 since the escalation began.
-🛡️ AA/Houthis down 12 KSA drones over the capital and several governorates in 24 hours.
-📊 IRG/PLC says its forces carried out 1,112 strikes, incl. 162 air strikes, across the fronts.
+📊 KSA carried out 135 air strikes and missiles in 24 hours, 9,297 since the escalation began.
+🛡️ AA/Houthis down 5 KSA drones in 12 hours.
+📊 IRG/PLC says its forces carried out 1,257 strikes, incl. 85 air strikes, across the fronts.
 
-📊 Since 1 Sep: 1478 incidents, 829 civilians killed, 1406 injured
+📊 Since 1 Sep: 1495 incidents, 833 civilians killed, 1430 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
