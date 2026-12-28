@@ -1,35 +1,41 @@
-🇾🇪 <b>Yemen update | 27 Dec, 08:09 (Sana'a)</b>
-<i>Reports up to 27 Dec, 04:21</i>
+🇾🇪 <b>Yemen update | 28 Dec, 08:09 (Sana'a)</b>
+<i>Reports up to 28 Dec, 04:21</i>
 
 <b>📍 Taiz</b>
-✈️ KSA air strikes on homes kill 2 women and a child in Al-A'dan, Sabir al-Mawadim, and a child in Dhabah, Mawiyah.
-✈️ KSA strike on a home in Harat Al-Qasr, Salah, east Taiz city, kills girl Ruqayya, 8. A child is injured in Sanamat, Al-Misrakh.
-✈️ KSA strikes hit Al-Thawra school in Al-Mukha before exams, Al-Rahidah customs in Khadir and the roads office in Salah (4).
-📍 AA/Houthi forces take Al-Qahira citadel in Taiz city and push into its southern outskirts.
-⚠️ IRG/PLC says AA/Houthi snipers killed 3 civilians in Mashra'a wa Hadnan, and an AA/Houthi drone hit a displaced shelter in Sinah, killing 7.
+✈️ 2 KSA air strikes on Mafraq Shar'ab market, Al-Ta'iziyah, kill 18 and injure 21 incl. children. IRG/PLC says an AA/Houthi missile hit it.
+✈️ KSA strike on Warzan market, Khadir, injures 6 incl. children. A strike on a car park in Al-Hawban kills 1, injures 6.
+🏫 KSA strikes hit 4 schools in Salah and Al-Dabab, 3 in Al-Rahidah, and the Hayfan government complex.
+📍 AA/Houthi forces take the centre of Mashra'a wa Hadnan, large parts of Salah and the rest of Al-Misrakh.
 
 <b>📍 Sana'a</b>
-✈️ KSA strike on a tank factory and homes in Shu'ub kills a child and injures 9. A strike on a hangar in Bani al-Harith injures 16.
-✈️ KSA strikes on 2 factories in Al-Hanajir, Hamdan, injure 6. Strikes also hit 2 factories in Bani Matar and a pipe warehouse.
-💥 KSA attacks on a clothing warehouse, Sixty street, injure 7 incl. 3 civil defence workers. Attacks hit the Republican Palace and Al-Qa' power station, At-Tahrir.
+💥 KSA attack on At-Tahrir injured 6, toll now given. KSA says the Republican Palace report is false. A juice factory in Hamdan is hit.
+
+<b>📍 Amran</b>
+💥 KSA attack on the Huth power station kills a child and injures 4.
 
 <b>📍 Sa'dah</b>
-🔻 A boy dies of wounds from a KSA strike on a farm in Al-Mifa', Sahar, where his 3 brothers were killed. KSA artillery shells Munabbih.
+💥 KSA fire injures 2 in Hattab, Baqim. An attack hits the oil company building in Sa'dah city.
 
-<b>📍 Lahj</b>
-✈️ KSA strike hits the community college in Al-Hajr, Al-Qubaytah.
+<b>📍 Hodeidah</b>
+✈️ 5 KSA air strikes hit a factory in Al-Qutay'.
+
+<b>📍 Ibb</b>
+✈️ 2 KSA air strikes hit Al-Jarajir and Jahb villages, Jiblah.
+
+<b>📍 Al-Dhale</b>
+✈️ 4 KSA air strikes hit Al-Fakhir, Qa'tabah.
+
+<b>📍 Hajjah</b>
+💥 KSA attack hits the power station in Hajjah city.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthis strike power stations 8 and 5 in Riyadh and a radar in Khamis Mushait. KSA says it intercepted a cruise missile, debris killed 2 women and injured 24.
-
-<b>🌊 Red Sea</b>
-⚓ KSA says it acted against 4 ships bringing supplies to Ras Isa port, Hodeidah.
+🚀 AA/Houthis strike power station 8 and a target in Riyadh, Jeddah port and the 18th Brigade in Jizan. KSA says a Jeddah transformer was hit and 2 drones downed.
+🛡️ AA/Houthi drone attack on Riyadh halts flights. KSA says it downed a drone.
 
 <b>🏛️ Nationwide</b>
-📊 KSA carried out 197 air strikes and missiles in 24 hours, the highest daily count so far, 9,494 in total.
-🛡️ AA/Houthis down a ScanEagle drone over Hajjah.
-📊 IRG/PLC says it carried out 723 strikes, incl. 142 air strikes, 136 of them in Taiz.
+📊 KSA carried out 136 air strikes and missiles in 24 hours, 9,630 in total.
+📊 IRG/PLC says it carried out 1,023 strikes, incl. 161 air strikes.
 
-📊 Since 1 Sep: 1515 incidents, 840 civilians killed, 1469 injured
+📊 Since 1 Sep: 1534 incidents, 860 civilians killed, 1514 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
