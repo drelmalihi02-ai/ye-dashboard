@@ -1,41 +1,38 @@
-🇾🇪 <b>Yemen update | 28 Dec, 08:09 (Sana'a)</b>
-<i>Reports up to 28 Dec, 04:21</i>
+🇾🇪 <b>Yemen update | 29 Dec, 08:08 (Sana'a)</b>
+<i>Reports up to 29 Dec, 04:19</i>
 
 <b>📍 Taiz</b>
-✈️ 2 KSA air strikes on Mafraq Shar'ab market, Al-Ta'iziyah, kill 18 and injure 21 incl. children. IRG/PLC says an AA/Houthi missile hit it.
-✈️ KSA strike on Warzan market, Khadir, injures 6 incl. children. A strike on a car park in Al-Hawban kills 1, injures 6.
-🏫 KSA strikes hit 4 schools in Salah and Al-Dabab, 3 in Al-Rahidah, and the Hayfan government complex.
-📍 AA/Houthi forces take the centre of Mashra'a wa Hadnan, large parts of Salah and the rest of Al-Misrakh.
-
-<b>📍 Sana'a</b>
-💥 KSA attack on At-Tahrir injured 6, toll now given. KSA says the Republican Palace report is false. A juice factory in Hamdan is hit.
+✈️ KSA air strikes on workers, then paramedics, on the Al-Mukha coast, Al-Makha, kill more than 15 and injure 11 incl. children.
+🏥 KSA strike near Al-Mukha general hospital, Al-Makha, badly damages the building.
+✈️ KSA strike in Al-Hawban, Al-Ta'iziyah, kills Abdulqawi Al-Junaid of the Taiz information office.
+🔻 Mafraq Shar'ab market toll now 12 killed, 40 injured. AA/Houthis deny firing missiles on Taiz.
+✈️ KSA strikes hit 3 homes and the cultural centre in Wadi Salah, Salah.
+🎯 AA/Houthis kill IRG/PLC 4th Military Region commander Hamdi Shukri. IRG/PLC confirms his death.
 
 <b>📍 Amran</b>
-💥 KSA attack on the Huth power station kills a child and injures 4.
+🔻 Huth power station toll rises to 1 killed, 7 injured. A clinic and shops are damaged.
+💥 KSA attack on the Khamir power station injures 1.
+
+<b>📍 Sana'a</b>
+📡 4 KSA air strikes hit the telecom network on Jabal Darwah, Sanhan. A KSA attack hits the Bani Hushaysh network.
 
 <b>📍 Sa'dah</b>
-💥 KSA fire injures 2 in Hattab, Baqim. An attack hits the oil company building in Sa'dah city.
-
-<b>📍 Hodeidah</b>
-✈️ 5 KSA air strikes hit a factory in Al-Qutay'.
-
-<b>📍 Ibb</b>
-✈️ 2 KSA air strikes hit Al-Jarajir and Jahb villages, Jiblah.
+📡 2 KSA air strikes hit the telecom network in Bani Uwayr, Sahar. KSA artillery hits homes and farms in Razih.
 
 <b>📍 Al-Dhale</b>
-✈️ 4 KSA air strikes hit Al-Fakhir, Qa'tabah.
+🔻 New toll for the KSA strikes on Al-Fakhir, Qa'tabah: 1 killed, 3 injured, 9 homes destroyed.
 
-<b>📍 Hajjah</b>
-💥 KSA attack hits the power station in Hajjah city.
+<b>📍 Marib</b>
+⚠️ A KSA-left explosive remnant kills 4 in Dawar, Sirwah.
 
 <b>🇸🇦 Saudi Arabia</b>
-🚀 AA/Houthis strike power station 8 and a target in Riyadh, Jeddah port and the 18th Brigade in Jizan. KSA says a Jeddah transformer was hit and 2 drones downed.
-🛡️ AA/Houthi drone attack on Riyadh halts flights. KSA says it downed a drone.
+🚀 A senior Syrian defence official is reported killed by an AA/Houthi missile strike in Saudi Arabia.
+⚠️ AA/Houthis warn against using Saudi airspace, except over Mecca and Medina.
 
 <b>🏛️ Nationwide</b>
-📊 KSA carried out 136 air strikes and missiles in 24 hours, 9,630 in total.
-📊 IRG/PLC says it carried out 1,023 strikes, incl. 161 air strikes.
+📊 KSA carried out 204 air strikes and missiles in 24 hours, the highest daily count, 9,834 in total.
+📊 IRG/PLC says it carried out 1,021 strikes, incl. 53 air strikes.
 
-📊 Since 1 Sep: 1534 incidents, 860 civilians killed, 1514 injured
+📊 Since 1 Sep: 1543 incidents, 875 civilians killed, 1551 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
