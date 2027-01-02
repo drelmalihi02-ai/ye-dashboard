@@ -1,42 +1,41 @@
-🇾🇪 <b>Yemen update | 1 Jan, 08:05 (Sana'a)</b>
-
-<b>📍 Lahj</b>
-🔻 KSA air strike on civilians in Al-Watiyah, Ras Al-Arah, kills 3 incl. a girl and injures another girl.
-🔻 Al-Nabiyah, Al-Madaribah, toll now 8 killed incl. women and children.
-🕌 KSA air strikes destroy the Al-Hamrani mosque in Jalis and hit Al-Khazj market, Al-Qubaytah.
-✈️ KSA strike reported on Radfan before dawn. IRG/PLC says an AA/Houthi missile hit Al-Hijrah village market.
-
-<b>📍 Sa'dah</b>
-📡 KSA air strikes on telecom sites in Al-Mahadhir, Allaf and Bani Uwayr, Sahar, kill 1. Jabal Al-Qafl also hit.
-💥 KSA fire injures 2 facing Shada. KSA shelling of Ghafirah, Al-Dhaher, kills livestock.
+🇾🇪 <b>Yemen update | 2 Jan, 08:09 (Sana'a)</b>
+<i>Reports up to 2 Jan, 04:28</i>
 
 <b>📍 Taiz</b>
-✈️ KSA air strike kills a shepherd in Maqashibah Al-Jabal, Hayfan.
-💥 IRG/PLC says AA/Houthi mortar fire kills 2 and injures 3 in Mashr'ah Wa Hadnan and hits an ambulance.
-🔎 Wadi Al-Qadi, Taiz city: AA/Houthis show fragments they say are a US-made guided bomb. IRG/PLC still blames an AA/Houthi missile.
-
-<b>📍 Hodeidah</b>
-🔻 2 KSA air strikes on As-Salif port kill 6 and injure 12.
-🏠 KSA attack on a home in Al-Khawkhah kills 3 and injures 2.
+✈️ KSA air strikes destroy homes and cars in Mashr'ah village, Mashr'ah Wa Hadnan, and hit a home in Al-Makha.
+✈️ KSA strikes hit homes and shops in Al-Sharajah, Jabal Habashi, and Al-Zaytoun school in Warzan, Khadir.
+🕌 KSA strike hits a Quran centre's student housing in Ash-Shamayatayn for the second time.
+💥 IRG/PLC says AA/Houthi shelling of 3 mosques in Taiz city during Friday prayers injures 19.
 
 <b>📍 Amran</b>
-🔻 KSA air strike on workers' housing at the Amran Cement Factory kills 10 and injures 15 (first toll).
+🔻 Amran Cement Factory workers' housing, Amran city: toll rises to 11 killed and 17 injured.
 
-<b>📍 Al-Bayda</b>
-✈️ 3 KSA air strikes hit a poultry farm in As-Sawadiyah.
+<b>📍 Al-Dhale</b>
+🔻 KSA air strike kills 1 and badly injures 1 in Khalban, Al-Husha.
+
+<b>📍 Sa'dah</b>
+💥 KSA fire injures 1 in Hattab, Baqim, and 1 facing Al Al-Shaykh, Munabbih.
+
+<b>📍 Lahj</b>
+💥 IRG/PLC says an AA/Houthi shell and drone kill a woman and injure 8 in Al-Saruwa, Al-Musaymir.
+
+<b>📍 Sana'a</b>
+💥 KSA attacks hit the capital twice late on 1 Jan.
 
 <b>📍 Dhamar</b>
-✈️ KSA air strike hits a gas trailer yard in Dhamar city.
-
-<b>🌊 Red Sea</b>
-⚠️ KSA says AA/Houthis are laying drifting sea mines in the southern Red Sea and it has cleared 26. IRG/PLC says 4 mines washed up off Midi.
+🏫 Dhamar University says the strike on the nearby gas yard badly damaged its administrative sciences faculty.
 
 <b>🇸🇦 Saudi Arabia</b>
-🛡️ KSA says it downed a ballistic missile and a cruise missile toward Riyadh, 2 drones and an explosive boat.
+🚀 AA/Houthis fire several ballistic missiles toward Saudi Arabia, alerts sound in Al-Kharj.
+
+<b>🌊 Red Sea</b>
+⚠️ KSA says it destroyed an AA/Houthi explosive boat in the southern Red Sea.
 
 <b>🏛️ Nationwide</b>
-📊 KSA carried out 206 air strikes in 24 hours, 10,522 in total.
+📊 KSA carried out 163 air strikes and missiles in 24 hours, 10,685 in total.
+🛡️ AA/Houthis down a KSA Karayel drone over Hajjah and 10 KSA drones in 24 hours.
+🇮🇷 AA/Houthis declare solidarity with Iran after new US and Israeli strikes.
 
-📊 Since 1 Sep: 1591 incidents, 949 civilians killed, 1654 injured
+📊 Since 1 Sep: 1600 incidents, 953 civilians killed, 1666 injured
 
 <a href="https://drelmalihi02-ai.github.io/ye-dashboard/">Open the dashboard</a>
